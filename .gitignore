@@ -1,0 +1,18 @@
+# --- Java Bytecode ---
+*.class
+
+# --- Build Folders ---
+bin/
+target/
+
+# --- STS / Eclipse Metadata (The most important part) ---
+.settings/
+.classpath
+.project
+.factorypath
+.metadata/
+
+# --- OS Specific Junk ---
+.DS_Store
+Thumbs.db
+desktop.ini
